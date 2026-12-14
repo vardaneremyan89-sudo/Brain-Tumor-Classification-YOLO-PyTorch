@@ -158,3 +158,8 @@ This project demonstrates the application of modern deep learning techniques to 
 ## Disclaimer
 
 This project is developed exclusively for educational and research purposes. The model is not clinically validated and must not be used as a substitute for professional medical diagnosis. Model confidence scores do not represent clinically established probabilities of disease.
+
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/438b5002-db94-44b8-a465-d37042e592df" />
+
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/c2e242bc-c0b7-4184-a032-e966a126b45b" />
+
